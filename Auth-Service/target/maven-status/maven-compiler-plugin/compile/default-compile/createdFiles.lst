@@ -1,0 +1,8 @@
+com\cfs\Auth_Service\service\AuthService.class
+com\cfs\Auth_Service\AuthServiceApplication.class
+com\cfs\Auth_Service\dto\LoginRequest.class
+com\cfs\Auth_Service\dto\AuthResponse.class
+com\cfs\Auth_Service\controller\AuthController.class
+com\cfs\Auth_Service\model\User.class
+com\cfs\Auth_Service\repository\UserRepository.class
+com\cfs\Auth_Service\dto\RegisterRequest.class
